@@ -36,3 +36,11 @@ export const PLAN_VIDEOS: Record<string, string> = {
   "fat-loss-challenge": "",
   "functional-training": "",
 };
+
+// Always 3 photo boxes on the plan page. Missing ones show as a template until you add photos.
+export function beforeAfterSlots(programId: string): BeforeAfter[] {
+  const real = (BEFORE_AFTER[programId] || []).slice(0, 3);
+  const slots = [...real];
+  while (slots.length < 3) slots.push({ name: `Client ${slots.length + 1}`, before: "", after: "" });
+  return slots;
+}
