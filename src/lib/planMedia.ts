@@ -4,7 +4,7 @@
 
 // true = show prices on the plan cards and the plan page price box.
 // false = blur them (the full price still shows in the "Complete your purchase" window and at checkout).
-export const SHOW_PRICES = true;
+export const SHOW_PRICES = false;
 
 // Short looping clip that plays behind each plan card on the home page.
 // Best: a 3-6 second muted .mp4 under 1 MB. A .gif also works.
